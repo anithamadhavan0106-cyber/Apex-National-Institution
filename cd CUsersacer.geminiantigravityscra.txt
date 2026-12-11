@@ -1,0 +1,10 @@
+cd "C:\Users\acer\.gemini\antigravity\scratch\institution-app"
+npm start
+
+
+
+cd "C:\Users\acer\.gemini\antigravity\scratch\institution-app\react-vite"
+npm run dev
+
+
+http://localhost:5173/
